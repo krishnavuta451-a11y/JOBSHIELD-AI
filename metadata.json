@@ -1,0 +1,5 @@
+{
+  "name": "JobShield AI",
+  "description": "An intelligent fraud detection platform designed to protect students and job seekers from fake job and internship scams using advanced machine learning to calculate Scam Risk Scores with transparent explanations.",
+  "requestFramePermissions": []
+}
